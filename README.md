@@ -1,45 +1,34 @@
 # Python Syntax Workbooks (Reps → Solve → Refactor)
 
-This repo is a typing-first Python training system.
+A personal Python learning resource built around typing practice, problem solving and refactoring. This repository contains starter exercises and tests, not completed solutions or proof of independent programming proficiency.
 
-You don’t “watch a tutorial.” You **type code** and you **prove it works** with tests.
+## Learning method
 
-Each lesson is a 3-page micro-cycle:
+1. **Reps:** practice typing the supplied pattern.
+2. **Solve:** implement a function from a written prompt.
+3. **Refactor:** improve readability without changing behavior.
 
-1) **REPS** (Page 1): Type the given function **10x** to lock in syntax + patterns.
-2) **SOLVE** (Page 2): Use the same pattern to solve a prompt from scratch.
-3) **REFACTOR** (Page 3): Improve readability (“pythonic”) without changing behavior.
-
-Tests are split per page so you always get clean pass/fail feedback.
-
----
-
-## Requirements
-
-- Python 3.11+ recommended
-- VS Code
-- (Optional but recommended) Git
-
----
-
-## VS Code settings (training mode)
-
-Turn off “helpful” autocomplete so you’re actually training.
-
-In VS Code Settings:
-- Disable: **Editor: Inline Suggest Enabled**
-- Disable: **Editor: Suggest On Trigger Characters**
-- Optional: set **Accept Suggestion On Enter** = Off
-
-Tip: create a dedicated VS Code “Profile” named `Python Training` so you can switch back to normal dev mode later.
-
----
+The current repository contains the starter files and tests for Workbook 1, Lesson 1. Functions marked `TODO` and `pass` are intentionally unfinished. Tests may fail until exercises are completed; a green test alone does not establish independent competence.
 
 ## Setup (Windows / PowerShell)
 
-From repo root:
+Run from the repository root with Python 3.11 or newer:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m pytest -q
+```
+
+To focus on one lesson page:
+
+```powershell
+python -m pytest workbooks/wb01_foundations/tests/test_wb01_l01_p1_reps.py -q
+```
+
+Use the supplied worksheet in `workbooks/wb01_foundations/lesson01/assignments/` and disable AI inline suggestions during independent practice if appropriate. Keep completed practice work separate from starter exercises. Do not commit credentials or private learning assessments.
+
+## Status
+
+Learning resource in development. The starter exercises have not been presented as finished engineering projects. Test execution has not been verified as part of this documentation update.
